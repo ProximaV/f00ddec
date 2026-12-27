@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **Repository Consolidated:** Active development and prebuilt Windows x64 IDA Pro 9.5+ binaries have moved to [**ProximaV/ida-suite**](https://github.com/ProximaV/ida-suite) (see [$(System.Collections.DictionaryEntry.Value)](https://github.com/ProximaV/ida-suite/tree/main/architectures/mep/f00ddec) and [**Releases**](https://github.com/ProximaV/ida-suite/releases)).
+
 # f00ddec — A PS Vita F00D (Toshiba MeP) Decompiler for IDA Pro
 
 `f00ddec` is a high-fidelity decompiler for firmware running on the PlayStation Vita's **F00D** security processor (a little-endian **Toshiba MeP-c4** core). It operates both as an interactive **Hex-Rays-style decompiler plugin for IDA Pro 9.x / 8.x** and as a **standalone headless decompiler and lifter** requiring zero IDA dependencies.
